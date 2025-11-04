@@ -1,0 +1,12 @@
+pandas
+numpy
+scipy
+prophet
+xgboost
+lightgbm
+mlflow
+boto3
+virtualenv
+python-dotenv
+cmdstanpy
+kagglehub
